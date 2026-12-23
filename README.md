@@ -1,4 +1,5 @@
-# skyhigh-academy - Hands-on cloud engineering labs and projects from SkyHigh Academy, covering AWS, networking, Linux, and Bash, with more added as I progress.
+# Skyhigh-Academy 
+Hands-on cloud engineering labs and projects from SkyHigh Academy, covering AWS, networking, Linux, and Bash, with more added as I progress.
 # SkyHigh Academy: Cloud Engineering Journey
 
 I'm Clarence Allen, and I'm building a career in cloud engineering. I started
